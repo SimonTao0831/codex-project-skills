@@ -1,0 +1,9 @@
+# Archive and migrate
+
+Capture reusable findings from authorized work. Prefer a focused account of a technical choice, significant failure, experiment, review or milestone. Keep routine status and small implementation updates in the ledger. Omit transcripts, credentials, private identifiers and raw bulk outputs.
+
+1. Search the index and archive before creating a record. Extend the matching record for new evidence on the same question. Split materially different mechanisms into linked records. Preserve conflicting observations and their conditions.
+2. Assign one index editor for concurrent work, normally the Manager. Authors can prepare drafts without reserving IDs. The editor re-reads both disk records and index immediately before assigning the next unused number above the highest known ID. Use exclusive creation for new files. If the index or target changed, reconcile first and retry with a free ID. Never renumber past records or overwrite a concurrent change.
+3. Use the record template and metadata contract. Preserve the original author, date and evidence. Add the scope, findings, evidence, limits and next check. Record failed attempts when informative. Link relevant project files by relative path. Cite run IDs and sources so claims are traceable.
+4. Update the index row and relevant cross-references together. For a migration, first validate in legacy mode, work from a snapshot, preserve names, IDs, dates, unknown fields and historical bodies. Add dated current-state notes and fill new fields from evidence. Leave unknowns explicit. Compare against the snapshot and validate before replacing files.
+5. Run strict validation on the migrated standard archive. Check duplicate subjects, outdated claims, superseded guidance, assumptions and link meaning manually. Escalate unresolved conflicts. Report what was preserved, added or updated. A repeat pass without new evidence should produce no duplicate records or gratuitous date changes.

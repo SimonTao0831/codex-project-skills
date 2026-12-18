@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Storage"
+  short_description: "Audit storage and review cleanup candidates safely"
+  default_prompt: "Use $project-storage to audit this project and list cleanup candidates without deleting anything."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project QA"
+  short_description: "Independently verify candidates and retest project fixes"
+  default_prompt: "Use $project-qa to verify the assigned candidate and report independent evidence and gaps."

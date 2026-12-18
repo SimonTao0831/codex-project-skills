@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project SWE"
+  short_description: "Implement assigned changes and hand off tested candidates"
+  default_prompt: "Use $project-swe to implement my assigned change and prepare a tested candidate for review."
